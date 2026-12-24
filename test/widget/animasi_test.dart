@@ -27,9 +27,9 @@ void main() {
     await tester.pump(const Duration(milliseconds: 200)); // tengah animasi
     final tengah = _warna(tester, 1);
     expect(tengah, isNot(Colors.white));
-    expect(tengah, isNot(Colors.green.shade400));
+    expect(tengah, isNot(Colors.green.shade500));
     await tester.pump(const Duration(milliseconds: 300));
-    expect(_warna(tester, 1), Colors.green.shade400);
+    expect(_warna(tester, 1), Colors.green.shade500);
     await tester.pump(const Duration(seconds: 2));
   });
 
@@ -66,4 +66,5 @@ void main() {
     expect(find.text('30'), findsOneWidget);
   });
 }
+
 

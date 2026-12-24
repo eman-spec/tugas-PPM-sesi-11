@@ -11,7 +11,16 @@ class NusaKuisApp extends StatelessWidget {
     return MaterialApp(
       title: 'NusaKuis',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(colorSchemeSeed: Colors.indigo, useMaterial3: true),
+      theme: ThemeData(
+        colorSchemeSeed: const Color(0xFF3949AB),
+        useMaterial3: true,
+        scaffoldBackgroundColor: const Color(0xFFF3F4FB),
+        appBarTheme: const AppBarTheme(
+            backgroundColor: Colors.transparent,
+            elevation: 0,
+            scrolledUnderElevation: 0,
+            centerTitle: true),
+      ),
       home: const KategoriScreen(),
     );
   }
