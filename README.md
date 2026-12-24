@@ -18,11 +18,12 @@ flutter test
 ```
 
 ## Screenshot
-Tambahkan setelah menjalankan di emulator/HP:
+Dijalankan di Chrome (`flutter run -d chrome`):
 
 | Kategori | Kuis | Hasil |
 |---|---|---|
-| ![Kategori](screenshots/kategori.png) | ![Kuis](screenshots/kuis.png) | ![Hasil](screenshots/hasil.png) |
+| ![Kategori](screenshots/kategori.jpg) | ![Kuis](screenshots/kuis.png) | ![Hasil](screenshots/hasil.png) |
 
 ## Rekaman layar
-![Demo](screenshots/demo.gif)
+[Tonton video demo (Hero, warna jawaban, bar waktu, skor)](screenshots/demo.mp4)
+
